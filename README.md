@@ -84,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
