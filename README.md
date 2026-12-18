@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0704-binary-search) |
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0009-palindrome-number) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
