@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0242-valid-anagram) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -124,4 +125,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/1657-determine-if-two-strings-are-close) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Gowhar77/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
